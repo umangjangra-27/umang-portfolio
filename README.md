@@ -1,50 +1,47 @@
-# Umang — 3D Developer Portfolio
+# Umang Jangra
 
-A premium, responsive developer portfolio built with React, TypeScript, Vite, React Three Fiber, Drei and Framer Motion.
+### Developer | Technology Enthusiast | Problem Solver
 
-## Palette
+A personal portfolio showcasing my journey in software development, creative engineering, and emerging technologies.
 
-- Moonlight: `#7B7B87`
-- Buttercream: `#E1DBCA`
-- Larkspur / dusty blue: `#CDD8E2`
-- Pine Sprig: `#646E64`
+## About
 
-## Run locally
+I'm passionate about exploring technology, solving problems, and building meaningful digital experiences.
 
-1. Install Node.js (LTS recommended).
-2. Extract this project.
-3. Open the project folder in VS Code.
-4. Run:
+This portfolio represents my technical interests, selected projects, skills, and continuous learning journey.
 
-```bash
-npm install
-npm run dev
-```
+## Tech Stack
 
-5. Open the local URL printed by Vite (usually http://localhost:5173).
+- React
+- TypeScript
+- Vite
+- Three.js
+- React Three Fiber
+- Framer Motion
+- HTML & CSS
 
-## Production build
+## Featured Projects
 
-```bash
-npm run build
-npm run preview
-```
+**RelayPoint**
 
-## Personalize before publishing
+A project handover platform that transforms scattered project activity into structured and useful handover information.
 
-Search the project for these placeholders and replace them:
+**BizPilot AI**
 
-- `hello@example.com` — your public contact email.
-- `https://www.linkedin.com/in/umang-jangra-581176416/` — confirm your LinkedIn URL.
-- Education details — add your expected graduation year if desired.
-- Project links — replace placeholder repository links for BizPilot AI and the ESP32 GPS project with their exact repositories.
-- Project status and descriptions — update them to reflect only features you have actually completed.
+An AI-powered business productivity platform focused on intelligent assistance and streamlined workflows.
 
-## Deploy
+## Features
 
-This is a standard Vite project. You can deploy it to Vercel, Netlify or Cloudflare Pages.
+- Interactive 3D experience
+- Animated interface
+- Personal profile section
+- Technical skills showcase
+- Selected project showcase
+- Responsive design
+- Smooth transitions and animations
 
-Build command: `npm run build`  
-Output directory: `dist`
+---
 
-The 3D hero uses a live WebGL canvas. On older devices, performance may vary; the canvas uses a modest device-pixel-ratio cap to help.
+*Designed and developed by Umang Jangra.*
+
+*Learning. Building. Exploring.*
